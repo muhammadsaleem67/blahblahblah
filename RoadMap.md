@@ -1,6 +1,6 @@
 # AI SALEEM: AI Student Assistant for English Learning & Education Management
 
-AI SALEEM is a production-grade, specialized AI companion designed to bridge educational pedagogy with a robust technical architecture. This platform delivers advanced features such as semantic PDF processing, interactive grammar correction, dynamic quiz evaluation, and personalized study planning using an expert academic persona.
+AI SALEEM is a production-grade, specialized AI companion designed to bridge educational pedagogy with a robust technical architecture. This platform delivers advanced features such as semantic PDF processing, interactive grammar correction, dynamic quiz evaluation, and personalized study planning using an expert academic persona. app is created by (Muhammad Saleem)
 
 ---
 
